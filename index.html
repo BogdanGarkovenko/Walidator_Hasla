@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>WALIDATOR HASŁA</title>
+    <link rel="stylesheet" href="/scss/index.css" />
+  </head>
+
+  <body>
+    <div class="card" role="region" aria-labelledby="validator-title">
+      <h2 id="validator-title">Sprawdź swoje super-tajne hasło!</h2>
+
+      <div class="row">
+        <input
+          type="text"
+          id="password-input"
+          placeholder="Wpisz hasło..."
+          aria-label="Wpisz hasło"
+        />
+        <button id="check-button" type="button">Sprawdź</button>
+      </div>
+
+      <p id="message-display" aria-live="polite"></p>
+      <p class="hint">
+        Hasło testowe: <strong>Akademia</strong>
+      </p>
+    </div>
+
+    <script src="/js/index.js"></script>
+  </body>
+</html>
